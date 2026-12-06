@@ -36,7 +36,9 @@ h3.serif{font-size:27px!important}
 .blk{margin-bottom:64px!important;gap:24px!important}
 .swipe{flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none;flex-basis:auto!important}
 .swipe::-webkit-scrollbar{display:none}
-.blk>.swipe{flex:0 0 calc(100% + 40px)!important}
+.blk:not(.swipe){display:block!important}
+.blk:not(.swipe)>div:first-child{margin-bottom:24px}
+body{overflow-x:clip}
 .swipe>*{flex:0 0 76%!important;scroll-snap-align:start}
 .tall{height:auto!important;aspect-ratio:4/5}
 #macht{padding:64px 0 72px!important}
